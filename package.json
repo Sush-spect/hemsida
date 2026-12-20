@@ -1,0 +1,25 @@
+{
+  "name": "hemsida",
+  "version": "1.0.0",
+  "description": "Egen hemsida för bl.a HP och andra personliga projekt",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check": "node --check src/worker.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sush-spect/hemsida.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Sush-spect/hemsida/issues"
+  },
+  "homepage": "https://github.com/Sush-spect/hemsida#readme",
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}
